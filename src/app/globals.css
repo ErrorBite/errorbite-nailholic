@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf7f2;
+    color: #211a16;
+  }
+
+  body {
+    background-color: #faf7f2;
+    color: #211a16;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #dfc5be;
+    color: #211a16;
+  }
+}
+
+.hairline-border {
+  border-color: rgba(33, 26, 22, 0.12);
+}
+
+.glass-ivory {
+  background: rgba(250, 247, 242, 0.84);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Subtle organic grain overlay for editorial warmth */
+.editorial-grain {
+  background-image: radial-gradient(
+    rgba(33, 26, 22, 0.04) 1px,
+    transparent 0
+  );
+  background-size: 24px 24px;
+}
